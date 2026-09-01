@@ -11,6 +11,10 @@ jobs:
   checkout-client-source-code:
     name: checkout code
     runs-on: ubuntu-latest
+    ## set default working directory for all run steps ##
+    defaults:
+      run:
+        working-directory: client
     steps:
       ## checkout source code ##
       - uses: actions/checkout@v7
@@ -23,4 +27,4 @@ jobs:
       ## install dependencies ##
       - name: install depedencies
         run: |
-          npm install
+          yarn install
