@@ -1,5 +1,4 @@
-name: CI for RGfarm
-
+name: CI for RGFarms
 on:
   push:
     branches:
@@ -7,8 +6,7 @@ on:
     paths:
       - "client"
       - "client/**"
-      - ".github/workflows/client.yml"
-
+      - ".github/workflows/client-ci.yml"
 jobs:
   checkout-client-source-code:
     name: checkout code
@@ -16,6 +14,3 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         id: checkout_id
-
-      - name: setup node env.
-        uses: actions/setup-node@v6
