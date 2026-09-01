@@ -19,3 +19,8 @@ jobs:
       ## setup node environment ##
       - name: setup node env.
         uses: actions/setup-node@v7
+
+      ## install dependencies ##
+      - name: install depedencies
+        run: |
+          npm install
