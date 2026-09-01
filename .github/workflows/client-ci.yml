@@ -12,5 +12,10 @@ jobs:
     name: checkout code
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      ## checkout source code ##
+      - uses: actions/checkout@v7
         id: checkout_id
+
+      ## setup node environment ##
+      - name: setup node env.
+        uses: actions/setup-node@v7
