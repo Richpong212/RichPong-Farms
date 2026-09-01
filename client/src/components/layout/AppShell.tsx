@@ -163,7 +163,7 @@ function RoleSwitcher() {
         </DropdownMenuRadioGroup>
         <DropdownMenuSeparator />
         <DropdownMenuItem asChild>
-          <Link to="/settings">Account settings</Link>
+          <Link to="/settings">Account settings 00</Link>
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

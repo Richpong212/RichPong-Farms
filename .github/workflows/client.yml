@@ -1,0 +1,17 @@
+name: CI for RGfarm
+
+on:
+  push:
+    branches:
+      - dev
+    paths:
+      - "client"
+      - "client/**"
+      - ".github/workflows/client.yml"
+
+jobs:
+  checkout-client-source-code:
+    name: checkout code
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
