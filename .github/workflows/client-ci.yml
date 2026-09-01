@@ -28,3 +28,7 @@ jobs:
       - name: install depedencies
         run: |
           yarn install
+      ## run quality checks ##
+      - name: quality check
+        run: |
+          yarn lint
